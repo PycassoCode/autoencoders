@@ -12,7 +12,7 @@ Para evaluar se usan el MSE, el PSNR y un clasificador «juez», que comprueba s
 ## Archivos
 
 - `entrega_final_no_comentarios.ipynb`: cuaderno final con el código y los resultados.
-- `entrega_fina_explicaciones_.ipynb`: versión anterior, con más explicaciones.
+- `entrega_final_explicaciones.ipynb`: versión anterior, con más explicaciones.
 
 ## Ejecución
 
